@@ -2,14 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://mfahadfaizi.github.io/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
         <priority>1.0</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/guides.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/tactics.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/privacy.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/terms.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.5</priority>
+    </url>
+    <url>
+        <loc>https://mfahadfaizi.github.io/tic-tac-battle-web/contact.html</loc>
+        <lastmod>2026-12-13</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
     </url>
     <url>
         <loc>https://mfahadfaizi.github.io/CV_Muhammad_Fahad_Qureshi.pdf</loc>
         <lastmod>2026-10-28</lastmod>
         <changefreq>monthly</changefreq>
-        <priority>0.8</priority>
+        <priority>0.7</priority>
     </url>
 </urlset>
